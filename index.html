@@ -4,16 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>LuftDings — Air quality on your Home Screen</title>
-  <meta name="description" content="LuftDings puts your air-quality sensor readings into iOS Home Screen and Lock Screen widgets. Free, no in-app purchases.">
+  <meta name="description" content="Home Screen and Lock Screen widgets for your own air-quality monitor or weather station. Free, no ads, no account.">
 
   <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon-64.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="stylesheet" href="style.css">
 
+  <meta name="apple-itunes-app" content="app-id=6782356091">
   <meta property="og:type" content="website">
   <meta property="og:title" content="LuftDings — Air quality on your Home Screen">
-  <meta property="og:description" content="Your air-quality sensor readings, right on your iOS Home Screen and Lock Screen widgets.">
-  <meta property="og:image" content="assets/icon.png">
+  <meta property="og:description" content="Home Screen and Lock Screen widgets for your own air-quality monitor or weather station.">
+  <meta property="og:image" content="https://luftdings.poschenrieder.io/assets/icon.png">
   <meta property="og:url" content="https://luftdings.poschenrieder.io/">
   <meta name="twitter:card" content="summary">
 </head>
@@ -31,25 +32,53 @@
 
   <section class="hero">
     <div class="inner">
-      <span class="pill">Free · No in-app purchases</span>
+      <span class="pill">Free · No ads · No account</span>
 
       <h1>Your air quality,<br>on your Home Screen.</h1>
-      <p class="tag">LuftDings brings your air-quality sensors into iOS Home Screen and Lock Screen widgets.</p>
+      <p class="tag">Widgets for the air-quality monitor or weather station you already own.</p>
 
-      <p class="store-note"><a href="https://testflight.apple.com/join/1QFue4bY" rel="noopener" target="_blank"><strong>Join the TestFlight beta</strong></a> · Free, with no in-app purchases.</p>
+      <a class="store-btn" href="https://apps.apple.com/app/id6782356091" rel="noopener">Download on the App Store</a>
+      <p class="store-note">iPhone and Apple Watch</p>
     </div>
   </section>
 
   <main>
-    <p class="lede">LuftDings is a work in progress. In the meantime, see our <a href="privacy/">Privacy Policy</a>, <a href="impressum/">Impressum</a>, or get in touch via <a href="support/">Support</a>.</p>
+    <div class="shots">
+      <figure class="shot"><div class="frame"><img src="assets/screens/01_widgets.jpg" alt="Small, medium and large Home Screen widgets showing radon, CO₂, temperature and humidity" loading="lazy"></div><figcaption class="cap">Home Screen</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="assets/screens/02_lockscreen.jpg" alt="Lock Screen widgets showing radon and CO₂" loading="lazy"></div><figcaption class="cap">Lock Screen</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="assets/screens/03_readings.jpg" alt="The app's readings screen" loading="lazy"></div><figcaption class="cap">All readings</figcaption></figure>
+      <figure class="shot"><div class="frame"><img src="assets/screens/04_devices.jpg" alt="Several devices from different vendors in one list" loading="lazy"></div><figcaption class="cap">Several devices</figcaption></figure>
+    </div>
+
+    <h2>Works with</h2>
+    <ul class="devices">
+      <li>Airthings</li>
+      <li>WeatherFlow Tempest</li>
+      <li>Netatmo</li>
+      <li>Awair</li>
+      <li>Ecowitt</li>
+      <li>Ambient Weather</li>
+      <li>AirGradient</li>
+      <li>SwitchBot</li>
+    </ul>
+    <p class="lede">Connect one or several. Some integrations are still in beta: if you own one of those devices, <a href="support/">tell us</a> whether the numbers look right.</p>
+
+    <div class="features">
+      <div class="card"><span class="ic"></span><h3>Your own key</h3><p>You connect with your own free API key from your vendor account. The app walks you through it.</p></div>
+      <div class="card"><span class="ic"></span><h3>No server in between</h3><p>Your iPhone talks to your vendor directly. There is no LuftDings account, and nothing is sent to us.</p></div>
+      <div class="card"><span class="ic fair"></span><h3>Always shows its age</h3><p>Every widget says when it last synced, so you never mistake an old reading for a current one.</p></div>
+    </div>
+
+    <p class="lede">No device yet? Open the app and tap “Try a demo” to see every screen and widget with sample data.</p>
   </main>
 
   <footer class="site">
     <a href="privacy/">Privacy</a>
+    <a href="datenschutz/">Datenschutz</a>
     <a href="impressum/">Impressum</a>
     <a href="support/">Support</a>
     <span class="disclaimer">
-      LuftDings is an unofficial, independent application for air-quality sensors and is not affiliated with, endorsed by, or sponsored by any sensor manufacturer.
+      LuftDings is an unofficial, independent app. It is not made by, affiliated with, or endorsed by Airthings, WeatherFlow, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient or SwitchBot. Their names are used only to describe the devices the app works with.
     </span>
   </footer>
 </body>

@@ -21,7 +21,7 @@
   <main>
     <h1>Datenschutzerklärung</h1>
     <p class="lede">Kurzfassung: Die App LuftDings erhebt nichts — kein Konto, kein Server, kein Tracking; alles geschieht auf deinem Gerät. Personenbezogene Daten erhalten wir nur, wenn du uns eine E-Mail schreibst oder an der TestFlight-Beta teilnimmst. Diese Website wird über GitHub Pages bereitgestellt, das — wie jeder Webserver — die IP-Adressen der Besucher in Server-Logs verarbeitet.</p>
-    <p><em>Stand: 13. November 2026.</em> English version: <a href="../privacy/">Privacy Policy</a>.</p>
+    <p><em>Stand: 26. November 2026.</em> English version: <a href="../privacy/">Privacy Policy</a>.</p>
 
     <h2>Verantwortlicher</h2>
     <p>Verantwortlicher im Sinne der DSGVO ist der im <a href="../impressum/">Impressum</a> genannte Betreiber. Kontakt: <a href="mailto:&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;</a>.</p>
@@ -33,16 +33,32 @@
     <h3>Was die App erhebt</h3>
     <p><strong>Nichts.</strong> Die App hat keinen Backend-Server, keine Analyse, keine Werbung, kein Tracking und keine datenerhebenden Dritt-SDKs. Es wird kein Konto angelegt; über die App erhalten, sehen oder speichern wir keinerlei deiner Daten. Im App Store ist die App als <strong>„Keine Daten erfasst“</strong> deklariert. (Ausnahmen, bei denen wir tatsächlich Daten erhalten, sind nur die unten beschriebene TestFlight-Beta und E-Mails, die du uns schickst.)</p>
 
-    <h3>Deine Airthings-Zugangsdaten</h3>
-    <p>Für Live-Daten gibst du deine eigenen Airthings-API-Zugangsdaten an (Client-ID und Secret, die du in deinem eigenen Airthings-Konto erzeugst — „Bring Your Own API Key“). Diese Zugangsdaten:</p>
+    <h3>Deine Zugangsdaten bei den Anbietern</h3>
+    <p>Für Live-Daten verbindest du einen oder mehrere der unten genannten Anbieter mit deinen eigenen API-Zugangsdaten, die du in deinem eigenen Konto bei diesem Anbieter erzeugst („Bring Your Own API Key“). Je nach Anbieter ist das ein API-Schlüssel, ein Token oder eine Client-ID mit Secret. Diese Zugangsdaten:</p>
     <ul>
-      <li>werden in deinem <strong>iOS-Schlüsselbund (Keychain)</strong> gespeichert und über den <strong>iCloud-Schlüsselbund Ende-zu-Ende-verschlüsselt</strong> zwischen deinen Apple-Geräten synchronisiert: Weder Apple noch wir können sie lesen. Deshalb sind sie nach einer Wiederherstellung aus dem Backup oder auf einem neuen iPhone wieder da. Ist der iCloud-Schlüsselbund ausgeschaltet, bleiben sie auf deinem Gerät. Netatmo-Anmeldungen werden nie synchronisiert; sie bleiben auf dem Gerät, auf dem du dich angemeldet hast;</li>
+      <li>werden in deinem <strong>iOS-Schlüsselbund (Keychain)</strong> gespeichert und über den <strong>iCloud-Schlüsselbund Ende-zu-Ende-verschlüsselt</strong> zwischen deinen Apple-Geräten synchronisiert: Weder Apple noch wir können sie lesen. Deshalb sind sie nach einer Wiederherstellung aus dem Backup oder auf einem neuen iPhone wieder da. Ist der iCloud-Schlüsselbund ausgeschaltet, bleiben sie auf deinem Gerät. Netatmo-Anmeldungen werden nie über den iCloud-Schlüsselbund synchronisiert; sie bleiben auf dem iPhone, auf dem du dich angemeldet hast, und, falls vorhanden, auf der damit gekoppelten Apple Watch;</li>
       <li>werden über einen privaten App-Group-Container auf dem Gerät an das Widget weitergegeben, damit es aktualisieren kann;</li>
+      <li>werden, wenn du die LuftDings-App auf der <strong>Apple Watch</strong> nutzt, über Apples WatchConnectivity-Verbindung zwischen den beiden Geräten von deinem iPhone an deine gekoppelte Uhr übergeben, damit die Uhr deine Messwerte selbst abrufen kann. Auf der Uhr liegen sie in deren eigenem Schlüsselbund und werden nicht über iCloud synchronisiert;</li>
       <li>werden <strong>niemals an uns</strong> oder an einen von uns betriebenen Server übertragen — für die App betreiben wir keine Server.</li>
     </ul>
 
-    <h3>Deine Luftqualitätsdaten</h3>
-    <p>Bei Live-Nutzung sendet die App deine Airthings-Zugangsdaten <strong>direkt von deinem Gerät an die Airthings Cloud API</strong> und erhält deine aktuellen Messwerte zurück. Diese werden lokal auf dem Gerät (im App-Group-Container) zwischengespeichert, damit die Widgets sie samt „Stand“-Zeit anzeigen können. Eine Weitergabe an uns oder an Dritte erfolgt nicht. <strong>Airthings ist eigenständig Verantwortlicher</strong> für die über dein Airthings-Konto verarbeiteten Daten; es gelten die Bedingungen und die <a href="https://www.airthings.com/privacy-policy" rel="noopener" target="_blank">Datenschutzerklärung von Airthings</a>, worauf wir keinen Einfluss haben.</p>
+    <h3>Deine Messdaten</h3>
+    <p>Bei Live-Nutzung sendet die App (und, falls du sie nutzt, die App auf der Apple Watch) deine Zugangsdaten <strong>direkt von deinem Gerät an den Anbieter, den du verbunden hast</strong>, und erhält deine aktuellen Messwerte zurück. Sie spricht nur die Server der Anbieter an, die du verbunden hast:</p>
+    <table class="vendors">
+      <thead><tr><th>Anbieter</th><th>Server, den die App anspricht</th><th>Datenschutzerklärung des Anbieters</th></tr></thead>
+      <tbody>
+        <tr><td>Airthings</td><td>consumer-api.airthings.com, accounts-api.airthings.com</td><td><a href="https://www.airthings.com/privacy-notice" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>WeatherFlow Tempest</td><td>swd.weatherflow.com</td><td><a href="https://tempest.earth/privacy-policy/" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Awair</td><td>developer-apis.awair.is</td><td><a href="https://getawair.com/legal/terms?tab=privacy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Ecowitt</td><td>api.ecowitt.net</td><td><a href="https://www.ecowitt.net/home/privacy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Ambient Weather</td><td>rt.ambientweather.net</td><td><a href="https://nkhome.com/privacy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>AirGradient</td><td>api.airgradient.com</td><td><a href="https://www.airgradient.com/privacy-policy/" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>SwitchBot</td><td>api.switch-bot.com</td><td><a href="https://www.switch-bot.com/pages/switchbot-privacy-policy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Netatmo</td><td>api.netatmo.com</td><td><a href="https://legals.netatmo.com/?goto=privacy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Davis WeatherLink</td><td>api.weatherlink.com</td><td><a href="https://www.davisinstruments.com/policies/privacy-policy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+      </tbody>
+    </table>
+    <p>Die Messwerte werden lokal auf dem Gerät (im App-Group-Container, auf der Uhr in deren eigenem Speicher) zwischengespeichert, damit Widgets und Komplikationen sie samt „Stand“-Zeit anzeigen können. Eine Weitergabe an uns oder an Dritte erfolgt nicht. <strong>Jeder Anbieter ist eigenständig Verantwortlicher</strong> für die über dein Konto bei ihm verarbeiteten Daten; es gelten seine eigenen Bedingungen und seine Datenschutzerklärung (oben verlinkt), worauf wir keinen Einfluss haben.</p>
 
     <h3>Demo-Modus</h3>
     <p>Ohne Zugangsdaten läuft die App im Demo-Modus mit eingebauten, fiktiven Beispieldaten. Es werden keine Netzwerkanfragen gestellt und keine Daten verlassen dein Gerät.</p>
@@ -76,7 +92,7 @@
     <p>Unser Postfach wird bei <strong>Apple (iCloud Mail)</strong> gehostet, Anbieter für Nutzer in der EU ist die <strong>Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Irland</strong>. Eine Verarbeitung durch die Apple Inc. in den USA ist möglich; diese ist unter dem EU-US Data Privacy Framework zertifiziert (Art. 45 DSGVO).</p>
 
     <h2>Empfänger</h2>
-    <p>Airthings (nur über dein eigenes Konto bei Live-Nutzung), GitHub (Website-Hosting) und Apple (App-Vertrieb, TestFlight, E-Mail-Hosting). Ein Verkauf oder eine sonstige Weitergabe an Dritte erfolgt nicht.</p>
+    <p>Die Anbieter, die du verbindest (Airthings, WeatherFlow Tempest, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot, Netatmo, Davis WeatherLink; jeweils nur über dein eigenes Konto bei Live-Nutzung), GitHub (Website-Hosting) und Apple (App-Vertrieb, TestFlight, E-Mail-Hosting). Ein Verkauf oder eine sonstige Weitergabe an Dritte erfolgt nicht.</p>
 
     <h2>Speicherdauer</h2>
     <ul>
@@ -87,7 +103,7 @@
     </ul>
 
     <h2>Deine Rechte</h2>
-    <p>Du hast nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18) und Datenübertragbarkeit (Art. 20) sowie auf Widerruf einer Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3), soweit eine solche vorliegt. Über die App selbst liegen uns keine Daten über dich vor; Daten haben wir nur, wenn du uns geschrieben oder an der TestFlight-Beta teilgenommen hast. Für deine Airthings-Daten wende dich an Airthings, für Server-Logs der Website an GitHub.</p>
+    <p>Du hast nach der DSGVO das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18) und Datenübertragbarkeit (Art. 20) sowie auf Widerruf einer Einwilligung mit Wirkung für die Zukunft (Art. 7 Abs. 3), soweit eine solche vorliegt. Über die App selbst liegen uns keine Daten über dich vor; Daten haben wir nur, wenn du uns geschrieben oder an der TestFlight-Beta teilgenommen hast. Für deine Daten bei einem Anbieter wende dich an diesen Anbieter, für Server-Logs der Website an GitHub.</p>
 
     <div class="note">
       <strong>Widerspruchsrecht (Art. 21 DSGVO).</strong> Soweit wir Daten auf Grundlage berechtigter Interessen (Art. 6 Abs. 1 lit. f DSGVO) verarbeiten, hast du das Recht, aus Gründen, die sich aus deiner besonderen Situation ergeben, jederzeit Widerspruch gegen diese Verarbeitung einzulegen. Wir verarbeiten die Daten dann nicht mehr, es sei denn, wir können zwingende schutzwürdige Gründe nachweisen, die deine Interessen überwiegen, oder die Verarbeitung dient der Geltendmachung, Ausübung oder Verteidigung von Rechtsansprüchen. Eine formlose E-Mail genügt.
@@ -118,7 +134,7 @@
     <a href="../support/">Support</a>
     <a href="../impressum/">Impressum</a>
     <span class="disclaimer">
-      LuftDings ist eine inoffizielle, unabhängige Anwendung für Airthings-Luftqualitätssensoren und steht in keiner Verbindung zu Airthings AS.
+      LuftDings ist eine inoffizielle, unabhängige App. Sie wird nicht von Airthings, WeatherFlow, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot oder Davis Instruments hergestellt, ist nicht mit ihnen verbunden und wird von ihnen nicht unterstützt. Diese Namen werden nur genannt, um die unterstützten Geräte zu beschreiben.
     </span>
   </footer>
 </body>

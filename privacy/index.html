@@ -21,7 +21,7 @@
   <main>
     <h1>Privacy Policy</h1>
     <p class="lede">Short version: the LuftDings app collects nothing — no account, no backend, no tracking; everything happens on your device. We only receive personal data if you email us or join the TestFlight beta. This website is hosted on GitHub Pages, which (like any web server) processes visitors’ IP addresses in its logs.</p>
-    <p><em>Last updated: 13 November 2026.</em> A German version is available: <a href="../datenschutz/">Datenschutzerklärung</a>.</p>
+    <p><em>Last updated: 30 November 2026.</em> A German version is available: <a href="../datenschutz/">Datenschutzerklärung</a>.</p>
 
     <h2>Controller</h2>
     <p>The controller responsible for data processing under the GDPR is the operator named in the <a href="../impressum/">Impressum / Legal Notice</a>. Contact: <a href="mailto:&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;</a>.</p>
@@ -33,8 +33,8 @@
     <h3>What the app collects</h3>
     <p><strong>Nothing.</strong> The app has no backend server, no analytics, no advertising, no tracking, and no third-party SDKs that collect data. We do not create an account for you, and through the app we never receive, see, or store any of your information. On the App Store the app declares <strong>“Data Not Collected.”</strong> (The only cases in which we do receive data are the TestFlight beta and emails you send us, both described below.)</p>
 
-    <h3>Your Airthings credentials</h3>
-    <p>To show live data you provide your own Airthings API credentials (a client ID and secret you generate in your own Airthings account — “Bring Your Own API Key”). These credentials:</p>
+    <h3>Your vendor credentials</h3>
+    <p>To show live data you connect the account you already have with the maker of your device (Airthings, WeatherFlow Tempest, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot or Davis WeatherLink), using your own API credentials that you create in that account (“Bring Your Own API Key”), or for Netatmo by signing in to Netatmo. These credentials:</p>
     <ul>
       <li>are stored in your <strong>iOS Keychain</strong> and sync between your Apple devices through <strong>iCloud Keychain, end-to-end encrypted</strong>: neither Apple nor we can read them. That is why they come back after restoring a backup or on a new iPhone. With iCloud Keychain turned off they stay on your device. Netatmo sign-ins never sync; they stay on the device where you signed in;</li>
       <li>are shared with the LuftDings widget through a private, on-device App Group container so the widget can refresh;</li>
@@ -42,7 +42,7 @@
     </ul>
 
     <h3>Your air-quality data</h3>
-    <p>When you use live data, the app sends your Airthings credentials <strong>directly from your device to the Airthings Cloud API</strong> and receives your latest sensor readings in return. Those readings are cached locally on your device (in the App Group container) so the widgets can display them and show a “last updated” time. This data is not sent to us or anywhere else. <strong>Airthings is an independent controller</strong> for the data processed through your Airthings account; its handling is governed by Airthings’ own terms and <a href="https://www.airthings.com/privacy-policy" rel="noopener" target="_blank">privacy policy</a>, over which we have no control.</p>
+    <p>When you use live data, the app sends your credentials <strong>directly from your device to the vendor’s own API</strong> (for example the Airthings Cloud API or the Davis WeatherLink API) and receives your latest sensor readings in return. Those readings are cached locally on your device (in the App Group container) so the widgets can display them and show a “last updated” time. This data is not sent to us or anywhere else. <strong>Each vendor is an independent controller</strong> for the data processed through your account with it; its handling is governed by that vendor’s own terms and privacy policy, over which we have no control.</p>
 
     <h3>Demo mode</h3>
     <p>Without credentials, the app runs in a demo mode using built-in, fictional sample data. No network requests are made and no data leaves your device.</p>
@@ -76,7 +76,7 @@
     <p>Our mailbox is hosted by <strong>Apple (iCloud Mail)</strong>; for users in the EU the provider is <strong>Apple Distribution International Ltd., Hollyhill Industrial Estate, Hollyhill, Cork, Ireland</strong>. Processing by Apple Inc. in the USA is possible; Apple Inc. is certified under the EU–US Data Privacy Framework (Art. 45 GDPR).</p>
 
     <h2>Recipients</h2>
-    <p>Airthings (only via your own account, when you use live data), GitHub (website hosting), and Apple (app distribution, TestFlight, email hosting). We do not sell or share data with anyone else.</p>
+    <p>The vendors you connect (only via your own account, when you use live data), GitHub (website hosting), and Apple (app distribution, TestFlight, email hosting). We do not sell or share data with anyone else.</p>
 
     <h2>Retention</h2>
     <ul>
@@ -87,7 +87,7 @@
     </ul>
 
     <h2>Your rights</h2>
-    <p>Under the GDPR you have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), and data portability (Art. 20), and to withdraw consent with effect for the future (Art. 7(3)) where processing is based on it. We hold no data about you from the app itself; we only hold data if you have emailed us or joined the TestFlight beta. For your Airthings data, please contact Airthings; for website server logs, please refer to GitHub.</p>
+    <p>Under the GDPR you have the right to access (Art. 15), rectification (Art. 16), erasure (Art. 17), restriction (Art. 18), and data portability (Art. 20), and to withdraw consent with effect for the future (Art. 7(3)) where processing is based on it. We hold no data about you from the app itself; we only hold data if you have emailed us or joined the TestFlight beta. For the data in your vendor account, please contact that vendor; for website server logs, please refer to GitHub.</p>
 
     <div class="note">
       <strong>Right to object (Art. 21 GDPR).</strong> Where we process data on the basis of legitimate interests (Art. 6(1)(f) GDPR), you have the right to object to that processing at any time, on grounds relating to your particular situation. We will then stop processing the data unless we can demonstrate compelling legitimate grounds that override your interests, or the processing is needed to establish, exercise, or defend legal claims. A simple email is enough.
@@ -118,7 +118,7 @@
     <a href="../support/">Support</a>
     <a href="../impressum/">Impressum</a>
     <span class="disclaimer">
-      LuftDings is an unofficial, independent application for Airthings air-quality sensors and is not affiliated with, endorsed by, or sponsored by Airthings AS.
+      LuftDings is an unofficial, independent app. It is not made by, affiliated with, or endorsed by Airthings, WeatherFlow, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot or Davis.
     </span>
   </footer>
 </body>

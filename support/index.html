@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — LuftDings</title>
-  <meta name="description" content="LuftDings support: how to get your Airthings API key, set up widgets, troubleshooting, and contact.">
+  <meta name="description" content="LuftDings support: how to connect your device, set up widgets, troubleshooting, and contact.">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -23,11 +23,13 @@
     <p class="lede">Need a hand? Email <a href="mailto:&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;</a> and I’ll get back to you.</p>
 
     <div class="note">
-      <strong>No Airthings account?</strong> You can still try everything. On the setup screen, tap <strong>“Try a demo”</strong> to explore the app and widgets with realistic sample data.
+      <strong>No device yet?</strong> You can still try everything. On the setup screen, tap <strong>“Try a demo”</strong> to explore the app and widgets with realistic sample data.
     </div>
 
-    <h2>Getting your Airthings API key</h2>
-    <p>LuftDings uses your own free Airthings API key to read your data (Bring Your Own API Key). Every Airthings account includes one at no extra cost. To create it:</p>
+    <h2>Connecting your device</h2>
+    <p>LuftDings works with devices from Airthings, WeatherFlow Tempest, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot or Davis WeatherLink. It reads your data with your own free API key from that vendor (Bring Your Own API Key); for Netatmo you sign in instead. The setup screen in the app lists the steps for each vendor and links to the right page.</p>
+
+    <h3>Example: your Airthings API key</h3>
     <ol>
       <li>Sign in to your Airthings account at <a href="https://dashboard.airthings.com" rel="noopener" target="_blank">dashboard.airthings.com</a>.</li>
       <li>Open the <strong>Integrations / API</strong> section and create a new API client.</li>
@@ -35,7 +37,7 @@
       <li>Copy the <strong>Client ID</strong> and <strong>Client Secret</strong> (use “Display secret” to reveal it).</li>
       <li>In LuftDings, paste both values on the setup screen and tap connect.</li>
     </ol>
-    <p>Your credentials are stored only in the iOS Keychain on your device and are sent directly to Airthings — never to us. See the <a href="../privacy/">Privacy Policy</a>.</p>
+    <p>Your credentials are stored only in the iOS Keychain on your device and are sent directly to your vendor — never to us. See the <a href="../privacy/">Privacy Policy</a>.</p>
 
     <h2>Adding a widget</h2>
     <ol>
@@ -47,20 +49,20 @@
 
     <h2>Frequently asked questions</h2>
 
-    <h3>Which Airthings devices are supported?</h3>
-    <p>Any device available through the Airthings Cloud API, including the WiFi-based View series. PM2.5 is shown on devices that report it, such as the View Plus.</p>
+    <h3>Which devices are supported?</h3>
+    <p>Devices that your vendor’s cloud API reports: for Airthings, any device in the Airthings Cloud API, including the WiFi-based View series. Integrations marked Beta in the app are built from the vendor’s public documentation and have not been checked against real hardware yet; if you own one, tell us whether the readings look right.</p>
 
     <h3>Why do I need an API key?</h3>
-    <p>Airthings’ official app has no iOS widgets and no public per-user login for third-party apps. LuftDings reads your data through your own API key instead, so your data stays under your control.</p>
+    <p>Most vendors offer no login for third-party apps, only a personal API key. LuftDings reads your data through your own key, straight from your iPhone, so your data stays under your control.</p>
 
     <h3>How often do the widgets update?</h3>
-    <p>iOS decides when widgets refresh — typically every 15–60 minutes — so readings are not real-time. LuftDings always shows a “last updated” time, and it refreshes gently to stay within Airthings’ API rate limit (120 requests per hour).</p>
+    <p>iOS decides when widgets refresh — typically every 15–60 minutes — so readings are not real-time. LuftDings always shows a “last updated” time, and it refreshes gently to stay within each vendor’s API limits. Tap the refresh button next to the time on a widget to update it right away.</p>
 
     <h3>The widget isn’t updating.</h3>
-    <p>Open the LuftDings app once to fetch fresh data and refresh the widgets. Make sure the app has network access and that your API credentials are still valid in your Airthings account.</p>
+    <p>Tap the refresh button on the widget, or open the LuftDings app, to fetch fresh data. Make sure the app has network access and that your API credentials are still valid in your vendor account.</p>
 
     <h3>I get an authentication error.</h3>
-    <p>Re-check your Client ID and Secret in the app, and confirm the API client still exists in your Airthings dashboard. Re-entering the credentials usually resolves it.</p>
+    <p>Re-check your API key in the app, and confirm it still exists in your vendor account. Re-entering the credentials usually resolves it.</p>
 
     <h3>Is my data private?</h3>
     <p>Yes. LuftDings has no server and collects nothing. Everything runs on your device. Details are in the <a href="../privacy/">Privacy Policy</a>.</p>
@@ -75,7 +77,7 @@
     <a href="../support/">Support</a>
     <a href="../impressum/">Impressum</a>
     <span class="disclaimer">
-      LuftDings is an unofficial, independent application for Airthings air-quality sensors and is not affiliated with, endorsed by, or sponsored by Airthings AS.
+      LuftDings is an unofficial, independent app. It is not made by, affiliated with, or endorsed by Airthings, WeatherFlow, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot or Davis.
     </span>
   </footer>
 </body>

@@ -21,7 +21,7 @@
   <main>
     <h1>Privacy Policy</h1>
     <p class="lede">Short version: the LuftDings app collects nothing — no account, no backend, no tracking; everything happens on your device. We only receive personal data if you email us or join the TestFlight beta. This website is hosted on GitHub Pages, which (like any web server) processes visitors’ IP addresses in its logs.</p>
-    <p><em>Last updated: 30 November 2026.</em> A German version is available: <a href="../datenschutz/">Datenschutzerklärung</a>.</p>
+    <p><em>Last updated: 4 December 2026.</em> A German version is available: <a href="../datenschutz/">Datenschutzerklärung</a>.</p>
 
     <h2>Controller</h2>
     <p>The controller responsible for data processing under the GDPR is the operator named in the <a href="../impressum/">Impressum / Legal Notice</a>. Contact: <a href="mailto:&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;</a>.</p>
@@ -36,13 +36,29 @@
     <h3>Your vendor credentials</h3>
     <p>To show live data you connect the account you already have with the maker of your device (Airthings, WeatherFlow Tempest, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot or Davis WeatherLink), using your own API credentials that you create in that account (“Bring Your Own API Key”), or for Netatmo by signing in to Netatmo. These credentials:</p>
     <ul>
-      <li>are stored in your <strong>iOS Keychain</strong> and sync between your Apple devices through <strong>iCloud Keychain, end-to-end encrypted</strong>: neither Apple nor we can read them. That is why they come back after restoring a backup or on a new iPhone. With iCloud Keychain turned off they stay on your device. Netatmo sign-ins never sync; they stay on the device where you signed in;</li>
+      <li>are stored in your <strong>iOS Keychain</strong> and sync between your Apple devices through <strong>iCloud Keychain, end-to-end encrypted</strong>: neither Apple nor we can read them. That is why they come back after restoring a backup or on a new iPhone. With iCloud Keychain turned off they stay on your device. Netatmo sign-ins never sync through iCloud Keychain; they stay on the iPhone where you signed in and, if you have one, its paired Apple Watch;</li>
       <li>are shared with the LuftDings widget through a private, on-device App Group container so the widget can refresh;</li>
+      <li>are passed from your iPhone to your paired <strong>Apple Watch</strong>, if you use the LuftDings watch app, over Apple’s WatchConnectivity link between the two devices, so the watch can fetch your readings itself. On the watch they are kept in the watch’s own keychain and do not sync through iCloud;</li>
       <li>are <strong>never transmitted to us</strong> or to any server we control — we operate no servers for the app.</li>
     </ul>
 
     <h3>Your air-quality data</h3>
-    <p>When you use live data, the app sends your credentials <strong>directly from your device to the vendor’s own API</strong> (for example the Airthings Cloud API or the Davis WeatherLink API) and receives your latest sensor readings in return. Those readings are cached locally on your device (in the App Group container) so the widgets can display them and show a “last updated” time. This data is not sent to us or anywhere else. <strong>Each vendor is an independent controller</strong> for the data processed through your account with it; its handling is governed by that vendor’s own terms and privacy policy, over which we have no control.</p>
+    <p>When you use live data, the app (and, if you use it, the Apple Watch app) sends your credentials <strong>directly from your device to the vendor you connected</strong> and receives your latest sensor readings in return. It contacts only the servers of the vendors you have connected:</p>
+    <table class="vendors">
+      <thead><tr><th>Vendor</th><th>Server the app contacts</th><th>Vendor’s privacy policy</th></tr></thead>
+      <tbody>
+        <tr><td>Airthings</td><td>consumer-api.airthings.com, accounts-api.airthings.com</td><td><a href="https://www.airthings.com/privacy-notice" rel="noopener" target="_blank">privacy policy</a></td></tr>
+        <tr><td>WeatherFlow Tempest</td><td>swd.weatherflow.com</td><td><a href="https://tempest.earth/privacy-policy/" rel="noopener" target="_blank">privacy policy</a></td></tr>
+        <tr><td>Awair</td><td>developer-apis.awair.is</td><td><a href="https://getawair.com/legal/terms?tab=privacy" rel="noopener" target="_blank">privacy policy</a></td></tr>
+        <tr><td>Ecowitt</td><td>api.ecowitt.net</td><td><a href="https://www.ecowitt.net/home/privacy" rel="noopener" target="_blank">privacy policy</a></td></tr>
+        <tr><td>Ambient Weather</td><td>rt.ambientweather.net</td><td>see ambientweather.com</td></tr>
+        <tr><td>AirGradient</td><td>api.airgradient.com</td><td><a href="https://www.airgradient.com/privacy-policy/" rel="noopener" target="_blank">privacy policy</a></td></tr>
+        <tr><td>SwitchBot</td><td>api.switch-bot.com</td><td><a href="https://www.switch-bot.com/pages/switchbot-privacy-policy" rel="noopener" target="_blank">privacy policy</a></td></tr>
+        <tr><td>Netatmo</td><td>api.netatmo.com</td><td><a href="https://legals.netatmo.com/?goto=privacy" rel="noopener" target="_blank">privacy policy</a></td></tr>
+        <tr><td>Davis WeatherLink</td><td>api.weatherlink.com</td><td><a href="https://www.davisinstruments.com/policies/privacy-policy" rel="noopener" target="_blank">privacy policy</a></td></tr>
+      </tbody>
+    </table>
+    <p>Those readings are cached locally on your device (in the App Group container, and on the watch in its own storage) so the widgets and complications can display them and show a “last updated” time. This data is not sent to us or anywhere else. <strong>Each vendor is an independent controller</strong> for the data processed through your account with it; its handling is governed by that vendor’s own terms and privacy policy (linked above), over which we have no control.</p>
 
     <h3>Demo mode</h3>
     <p>Without credentials, the app runs in a demo mode using built-in, fictional sample data. No network requests are made and no data leaves your device.</p>

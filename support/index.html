@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Support — LuftDings</title>
-  <meta name="description" content="LuftDings support: how to connect your device, set up widgets, troubleshooting, and contact.">
+  <meta name="description" content="LuftDings support: how to get your API key from each supported vendor, set up widgets and the Apple Watch, troubleshooting, and contact.">
   <link rel="stylesheet" href="../style.css">
 </head>
 <body>
@@ -23,28 +23,93 @@
     <p class="lede">Need a hand? Email <a href="mailto:&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;</a> and I’ll get back to you.</p>
 
     <div class="note">
-      <strong>No device yet?</strong> You can still try everything. On the setup screen, tap <strong>“Try a demo”</strong> to explore the app and widgets with realistic sample data.
+      <strong>No device or account yet?</strong> You can still try everything. On the setup screen, tap <strong>“Try a demo”</strong> to explore the app, the widgets and the Apple Watch app with sample devices from every supported vendor.
     </div>
 
-    <h2>Connecting your device</h2>
-    <p>LuftDings works with devices from Airthings, WeatherFlow Tempest, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot or Davis WeatherLink. It reads your data with your own free API key from that vendor (Bring Your Own API Key); for Netatmo you sign in instead. The setup screen in the app lists the steps for each vendor and links to the right page.</p>
+    <h2>Getting your API key</h2>
+    <p>LuftDings reads your devices with your own free API credentials from your vendor (Bring Your Own API Key). You create them once in your own account with that vendor. The app shows the same steps on each vendor’s setup screen, with a button that opens the right page. Airthings and WeatherFlow Tempest are listed directly on the setup screen; the beta vendors are under <strong>More devices</strong>.</p>
 
-    <h3>Example: your Airthings API key</h3>
+    <h3>Airthings</h3>
     <ol>
-      <li>Sign in to your Airthings account at <a href="https://dashboard.airthings.com" rel="noopener" target="_blank">dashboard.airthings.com</a>.</li>
-      <li>Open the <strong>Integrations / API</strong> section and create a new API client.</li>
-      <li>Choose the <strong>client-credentials</strong> flow (machine-to-machine).</li>
-      <li>Copy the <strong>Client ID</strong> and <strong>Client Secret</strong> (use “Display secret” to reveal it).</li>
-      <li>In LuftDings, paste both values on the setup screen and tap connect.</li>
+      <li>Sign in at <a href="https://dashboard.airthings.com/integrations/api-integration/" rel="noopener" target="_blank">dashboard.airthings.com</a>, then open the ☰ menu → <strong>Integrations</strong> → <strong>API</strong>.</li>
+      <li>Already have a client? Open it and check: <strong>Enable</strong> is on, the scope <code>read:device:current_values</code> is ticked, and <strong>Flow type</strong> is Client credentials (machine-to-machine).</li>
+      <li>No client yet? Tap <strong>Request API Client</strong> and create one with those settings.</li>
+      <li>Tap <strong>Display secret</strong>, then copy the Client ID and Secret into LuftDings.</li>
     </ol>
-    <p>Your credentials are stored only in the iOS Keychain on your device and are sent directly to your vendor — never to us. See the <a href="../privacy/">Privacy Policy</a>.</p>
+    <p>Airthings allows one client per account, and you can show its secret again at any time with “Display secret”.</p>
+
+    <h3>WeatherFlow Tempest</h3>
+    <ol>
+      <li>Sign in with your Tempest account at <a href="https://tempestwx.com/settings/tokens" rel="noopener" target="_blank">tempestwx.com</a>.</li>
+      <li>Open <strong>Settings → Data Authorizations</strong>.</li>
+      <li>Tap <strong>Create Token</strong> and give it a name (for example LuftDings).</li>
+      <li>Copy the token into LuftDings.</li>
+    </ol>
+
+    <h3>Awair (beta)</h3>
+    <ol>
+      <li>Open the Awair Home app and sign in.</li>
+      <li>Tap <strong>Awair+</strong> (bottom right), then <strong>Awair APIs</strong>.</li>
+      <li>Choose <strong>Cloud API</strong> and tap <strong>Get API Token</strong>.</li>
+      <li>Copy the token into LuftDings.</li>
+    </ol>
+
+    <h3>Ecowitt (beta, also Froggit)</h3>
+    <ol>
+      <li>Sign in at <a href="https://www.ecowitt.net/user/index" rel="noopener" target="_blank">ecowitt.net</a> (Froggit stations use the same account).</li>
+      <li>Open the account menu → <strong>Private Center</strong> → <strong>API Key</strong>.</li>
+      <li>Create an Application Key and an API Key.</li>
+      <li>Copy both into LuftDings.</li>
+    </ol>
+
+    <h3>Ambient Weather (beta)</h3>
+    <ol>
+      <li>Sign in at <a href="https://ambientweather.net/account" rel="noopener" target="_blank">ambientweather.net</a>.</li>
+      <li>Open <strong>Account</strong> (top right) → <strong>API Keys</strong>.</li>
+      <li>Create an API Key and an Application Key (both on the same page).</li>
+      <li>Copy both into LuftDings.</li>
+    </ol>
+
+    <h3>AirGradient (beta)</h3>
+    <ol>
+      <li>Sign in at <a href="https://app.airgradient.com/settings/place" rel="noopener" target="_blank">app.airgradient.com</a>.</li>
+      <li>Open the settings of your place.</li>
+      <li>Find the API access token there; each place has its own.</li>
+      <li>Copy the token into LuftDings.</li>
+    </ol>
+
+    <h3>SwitchBot (beta)</h3>
+    <ol>
+      <li>Open the SwitchBot app → <strong>Profile → Preferences → About</strong>.</li>
+      <li>Tap <strong>App Version</strong> 10 times to reveal Developer Options.</li>
+      <li>Open <strong>Developer Options</strong> and tap <strong>Get Token</strong>.</li>
+      <li>Copy the token and the secret key into LuftDings. More in SwitchBot’s <a href="https://github.com/OpenWonderLabs/SwitchBotAPI#getting-started" rel="noopener" target="_blank">API guide</a>.</li>
+    </ol>
+
+    <h3>Netatmo (beta)</h3>
+    <ol>
+      <li>Sign in at <a href="https://dev.netatmo.com/apps/" rel="noopener" target="_blank">dev.netatmo.com</a> and choose <strong>Create</strong> to add your own app (any name, for example LuftDings).</li>
+      <li>Copy the app’s client ID and client secret into LuftDings.</li>
+      <li>In the app’s <strong>Token generator</strong>, pick the scopes <code>read_station</code> and <code>read_homecoach</code> and generate a token.</li>
+      <li>Copy the refresh token into LuftDings.</li>
+    </ol>
+
+    <h3>Davis WeatherLink (beta)</h3>
+    <ol>
+      <li>Sign in at <a href="https://www.weatherlink.com/account" rel="noopener" target="_blank">weatherlink.com</a> with the account your station belongs to.</li>
+      <li>Open your account page.</li>
+      <li>Click <strong>Generate v2 Key</strong>. This creates your API Key and API Secret.</li>
+      <li>Copy both into LuftDings. Generating again replaces the secret; the key stays the same.</li>
+    </ol>
+
+    <p>Your credentials are stored in your device’s Keychain and sent directly to your vendor, never to us. See the <a href="../privacy/">Privacy Policy</a>.</p>
 
     <h2>Adding a widget</h2>
     <ol>
       <li>Touch and hold an empty area of your Home Screen until the apps jiggle.</li>
       <li>Tap the <strong>+</strong> in the top corner, search for <strong>LuftDings</strong>.</li>
       <li>Pick a size (small, medium, or large), then tap <strong>Add Widget</strong>.</li>
-      <li>Long-press the widget and choose <strong>Edit Widget</strong> to select which device and sensors it shows.</li>
+      <li>Long-press the widget and choose <strong>Edit Widget</strong> to select which readings it shows. One widget can show readings from several devices, and you can give it a name.</li>
     </ol>
 
     <h2>Frequently asked questions</h2>
@@ -58,6 +123,12 @@
     <h3>How often do the widgets update?</h3>
     <p>iOS decides when widgets refresh — typically every 15–60 minutes — so readings are not real-time. LuftDings always shows a “last updated” time, and it refreshes gently to stay within each vendor’s API limits. Tap the refresh button next to the time on a widget to update it right away.</p>
 
+    <h3>Does it work on Apple Watch?</h3>
+    <p>Yes. Install the LuftDings watch app and set up your connections on the iPhone; the watch takes them over from the iPhone and fetches readings itself. Complications are offered ready-made, one per device and reading.</p>
+
+    <h3>Do my keys move to a new iPhone?</h3>
+    <p>If you use iCloud Keychain, your keys sync to your other Apple devices, end-to-end encrypted, and come back after restoring a backup. Netatmo sign-ins are the exception: Netatmo replaces its sign-in token on every renewal, so two devices sharing one would sign each other out. Connect Netatmo again on a new iPhone.</p>
+
     <h3>The widget isn’t updating.</h3>
     <p>Tap the refresh button on the widget, or open the LuftDings app, to fetch fresh data. Make sure the app has network access and that your API credentials are still valid in your vendor account.</p>
 
@@ -65,7 +136,7 @@
     <p>Re-check your API key in the app, and confirm it still exists in your vendor account. Re-entering the credentials usually resolves it.</p>
 
     <h3>Is my data private?</h3>
-    <p>Yes. LuftDings has no server and collects nothing. Everything runs on your device. Details are in the <a href="../privacy/">Privacy Policy</a>.</p>
+    <p>Yes. LuftDings has no server and collects nothing. Everything runs on your devices. Details are in the <a href="../privacy/">Privacy Policy</a>.</p>
 
     <h2>Contact</h2>
     <p>Still stuck, or have a feature request? Email <a href="mailto:&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;</a>.</p>

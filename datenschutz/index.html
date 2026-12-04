@@ -21,7 +21,7 @@
   <main>
     <h1>Datenschutzerklärung</h1>
     <p class="lede">Kurzfassung: Die App LuftDings erhebt nichts — kein Konto, kein Server, kein Tracking; alles geschieht auf deinem Gerät. Personenbezogene Daten erhalten wir nur, wenn du uns eine E-Mail schreibst oder an der TestFlight-Beta teilnimmst. Diese Website wird über GitHub Pages bereitgestellt, das — wie jeder Webserver — die IP-Adressen der Besucher in Server-Logs verarbeitet.</p>
-    <p><em>Stand: 30. November 2026.</em> English version: <a href="../privacy/">Privacy Policy</a>.</p>
+    <p><em>Stand: 4. Dezember 2026.</em> English version: <a href="../privacy/">Privacy Policy</a>.</p>
 
     <h2>Verantwortlicher</h2>
     <p>Verantwortlicher im Sinne der DSGVO ist der im <a href="../impressum/">Impressum</a> genannte Betreiber. Kontakt: <a href="mailto:&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;">&#115;&#117;&#112;&#112;&#111;&#114;&#116;&#64;&#112;&#111;&#115;&#99;&#104;&#101;&#110;&#114;&#105;&#101;&#100;&#101;&#114;&#46;&#105;&#111;</a>.</p>
@@ -36,13 +36,29 @@
     <h3>Deine Zugangsdaten beim Hersteller</h3>
     <p>Für Live-Daten verbindest du dein bestehendes Konto beim Hersteller deines Geräts (Airthings, WeatherFlow Tempest, Netatmo, Awair, Ecowitt, Ambient Weather, AirGradient, SwitchBot oder Davis WeatherLink), mit deinen eigenen API-Zugangsdaten, die du in diesem Konto erzeugst („Bring Your Own API Key“), bei Netatmo durch Anmeldung bei Netatmo. Diese Zugangsdaten:</p>
     <ul>
-      <li>werden in deinem <strong>iOS-Schlüsselbund (Keychain)</strong> gespeichert und über den <strong>iCloud-Schlüsselbund Ende-zu-Ende-verschlüsselt</strong> zwischen deinen Apple-Geräten synchronisiert: Weder Apple noch wir können sie lesen. Deshalb sind sie nach einer Wiederherstellung aus dem Backup oder auf einem neuen iPhone wieder da. Ist der iCloud-Schlüsselbund ausgeschaltet, bleiben sie auf deinem Gerät. Netatmo-Anmeldungen werden nie synchronisiert; sie bleiben auf dem Gerät, auf dem du dich angemeldet hast;</li>
+      <li>werden in deinem <strong>iOS-Schlüsselbund (Keychain)</strong> gespeichert und über den <strong>iCloud-Schlüsselbund Ende-zu-Ende-verschlüsselt</strong> zwischen deinen Apple-Geräten synchronisiert: Weder Apple noch wir können sie lesen. Deshalb sind sie nach einer Wiederherstellung aus dem Backup oder auf einem neuen iPhone wieder da. Ist der iCloud-Schlüsselbund ausgeschaltet, bleiben sie auf deinem Gerät. Netatmo-Anmeldungen werden nie über den iCloud-Schlüsselbund synchronisiert; sie bleiben auf dem iPhone, auf dem du dich angemeldet hast, und, falls vorhanden, auf der damit gekoppelten Apple Watch;</li>
       <li>werden über einen privaten App-Group-Container auf dem Gerät an das Widget weitergegeben, damit es aktualisieren kann;</li>
+      <li>werden, wenn du die LuftDings-App auf der <strong>Apple Watch</strong> nutzt, über Apples WatchConnectivity-Verbindung zwischen den beiden Geräten von deinem iPhone an deine gekoppelte Uhr übergeben, damit die Uhr deine Messwerte selbst abrufen kann. Auf der Uhr liegen sie in deren eigenem Schlüsselbund und werden nicht über iCloud synchronisiert;</li>
       <li>werden <strong>niemals an uns</strong> oder an einen von uns betriebenen Server übertragen — für die App betreiben wir keine Server.</li>
     </ul>
 
     <h3>Deine Luftqualitätsdaten</h3>
-    <p>Bei Live-Nutzung sendet die App deine Zugangsdaten <strong>direkt von deinem Gerät an die API des Herstellers</strong> (etwa die Airthings Cloud API oder die Davis WeatherLink API) und erhält deine aktuellen Messwerte zurück. Diese werden lokal auf dem Gerät (im App-Group-Container) zwischengespeichert, damit die Widgets sie samt „Stand“-Zeit anzeigen können. Eine Weitergabe an uns oder an Dritte erfolgt nicht. <strong>Jeder Hersteller ist eigenständig Verantwortlicher</strong> für die über dein Konto bei ihm verarbeiteten Daten; es gelten seine Bedingungen und seine Datenschutzerklärung, worauf wir keinen Einfluss haben.</p>
+    <p>Bei Live-Nutzung sendet die App (und, falls du sie nutzt, die App auf der Apple Watch) deine Zugangsdaten <strong>direkt von deinem Gerät an den Hersteller, den du verbunden hast</strong>, und erhält deine aktuellen Messwerte zurück. Sie spricht nur die Server der Hersteller an, die du verbunden hast:</p>
+    <table class="vendors">
+      <thead><tr><th>Hersteller</th><th>Server, den die App anspricht</th><th>Datenschutzerklärung des Herstellers</th></tr></thead>
+      <tbody>
+        <tr><td>Airthings</td><td>consumer-api.airthings.com, accounts-api.airthings.com</td><td><a href="https://www.airthings.com/privacy-notice" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>WeatherFlow Tempest</td><td>swd.weatherflow.com</td><td><a href="https://tempest.earth/privacy-policy/" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Awair</td><td>developer-apis.awair.is</td><td><a href="https://getawair.com/legal/terms?tab=privacy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Ecowitt</td><td>api.ecowitt.net</td><td><a href="https://www.ecowitt.net/home/privacy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Ambient Weather</td><td>rt.ambientweather.net</td><td>siehe ambientweather.com</td></tr>
+        <tr><td>AirGradient</td><td>api.airgradient.com</td><td><a href="https://www.airgradient.com/privacy-policy/" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>SwitchBot</td><td>api.switch-bot.com</td><td><a href="https://www.switch-bot.com/pages/switchbot-privacy-policy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Netatmo</td><td>api.netatmo.com</td><td><a href="https://legals.netatmo.com/?goto=privacy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+        <tr><td>Davis WeatherLink</td><td>api.weatherlink.com</td><td><a href="https://www.davisinstruments.com/policies/privacy-policy" rel="noopener" target="_blank">Datenschutzerklärung</a></td></tr>
+      </tbody>
+    </table>
+    <p>Die Messwerte werden lokal auf dem Gerät (im App-Group-Container, auf der Uhr in deren eigenem Speicher) zwischengespeichert, damit Widgets und Komplikationen sie samt „Stand“-Zeit anzeigen können. Eine Weitergabe an uns oder an Dritte erfolgt nicht. <strong>Jeder Hersteller ist eigenständig Verantwortlicher</strong> für die über dein Konto bei ihm verarbeiteten Daten; es gelten seine eigenen Bedingungen und seine Datenschutzerklärung (oben verlinkt), worauf wir keinen Einfluss haben.</p>
 
     <h3>Demo-Modus</h3>
     <p>Ohne Zugangsdaten läuft die App im Demo-Modus mit eingebauten, fiktiven Beispieldaten. Es werden keine Netzwerkanfragen gestellt und keine Daten verlassen dein Gerät.</p>

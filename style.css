@@ -179,6 +179,12 @@ h3 { font-size: 18px; }
 
 ol li, ul li { margin: 6px 0; }
 
+/* Vendor list on the privacy pages: scrolls sideways on its own on a narrow phone */
+table.vendors { display: block; overflow-x: auto; border-collapse: collapse; width: 100%; margin: 16px 0 20px; font-size: 15px; background: var(--card); border: 1px solid var(--line); border-radius: 10px; }
+table.vendors th, table.vendors td { text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.vendors th { color: var(--muted); font-weight: 600; }
+table.vendors tr:last-child td { border-bottom: none; }
+
 /* ---------- Footer ---------- */
 
 footer.site { border-top: 1px solid var(--line); padding: 30px 20px; text-align: center; color: var(--muted); font-size: 14px; }
